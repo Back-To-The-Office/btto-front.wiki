@@ -1,5 +1,5 @@
-| Page.         | layout status | back-end integration |
-| ------------- |:-------------:| --------------------:|
-|               |               |                      |
-|               |               |                      |
-|               |               |                      |
+| Page.         | design status | layout status | back-end integration | deployed |
+| ------------- |:-------------:|:-------------:|---------------------:|:--------:|
+|               |               |               |                      |.         |
+|               |               |               |                      |.         |
+|               |               |               |                      |.         |
